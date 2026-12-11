@@ -1,0 +1,8 @@
+gerado/
+dados/
+*.db
+*.o
+criar_bancos
+estado
+municipio
+federal_falsa
